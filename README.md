@@ -4,3 +4,4 @@ this is a commit impersonating another github user
 checking vigilant mode
 checking vigilant mode 2
 checking vigilant mode 3
+checking vigilant mode 3 same author but signed
