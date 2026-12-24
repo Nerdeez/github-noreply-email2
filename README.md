@@ -26,3 +26,4 @@ hello world from web to see how the commits are signed
 hello world
 bad commit
 good commit
+showing a good commit
