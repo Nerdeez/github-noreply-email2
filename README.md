@@ -27,3 +27,4 @@ hello world
 bad commit
 good commit
 showing a good commit
+with bad email
