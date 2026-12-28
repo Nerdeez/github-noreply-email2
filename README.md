@@ -30,3 +30,4 @@ showing a good commit
 with bad email
 we are signing with ssh
 trying to sign with gpg key
+creating a gpg key with the right email
